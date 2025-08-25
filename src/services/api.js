@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:3002/api",
+  baseURL: "https://cameratrackserver.onrender.com/api",
 });
 
 export default API;
