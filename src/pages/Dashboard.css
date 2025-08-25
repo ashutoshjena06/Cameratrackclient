@@ -1,0 +1,7 @@
+.dashboard-bg {
+    backgroundImage: "url('/login-bg.jpeg')";
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 20px;
+}

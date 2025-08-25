@@ -1,0 +1,14 @@
+body {
+  background-color: #f5f5f5;
+}
+
+.transparent-input {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(1px);
+}
+
+.transparent-input::placeholder {
+  color: #eee;
+}
